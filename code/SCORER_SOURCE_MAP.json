@@ -1,0 +1,248 @@
+[
+  {
+    "source": "original/amos/aggregate.py",
+    "destination": "code/stats/amos/aggregate.py",
+    "source_sha256": "d4f06d7da0364d765508b3f1c0ef688f560270aa441ff03beb1bbdf946b6fc07",
+    "destination_sha256": "a1b4445a734e34373d35891f3d3c0251242e229f3ba162c7fcafb5cd22ea2354",
+    "retained_definitions": [
+      "EVALUATOR",
+      "BOOTSTRAP_B",
+      "PEARSON_SEED",
+      "PHASE2_SEED",
+      "SYSTEMS",
+      "COMMON",
+      "ORGANS",
+      "SAME",
+      "CROSS0",
+      "CROSS1",
+      "CROSS",
+      "GAP",
+      "sha256",
+      "dump_json",
+      "percentile",
+      "pearson",
+      "correlations",
+      "pearson_bootstrap",
+      "phase2_summaries",
+      "validate_nifti",
+      "merge_organ_masks",
+      "shared_missingness_macros",
+      "finalize_organ_frames",
+      "run_evaluator",
+      "aggregate_metrics"
+    ]
+  },
+  {
+    "source": "original/amos/analysis/__init__.py",
+    "destination": "code/stats/amos/analysis/__init__.py",
+    "source_sha256": "f835f115890455d566add43d0da13054cf967e0daa6ba9586cb644eae9d39a32",
+    "destination_sha256": "553b8155bf923a6a643d159a053c0a089adc06bb73da5d879bb5b78d83c9f5d6"
+  },
+  {
+    "source": "original/amos/analysis/common.py",
+    "destination": "code/stats/amos/analysis/common.py",
+    "source_sha256": "f4f16171b0239b0d6f05eae07b3edaf1c3077921223755f1eaaf82cc21fa6a13",
+    "destination_sha256": "1e966346fb395fd6bba671c76121be9fab09e45cbd8f5cea381e711def4584f4",
+    "retained_definitions": [
+      "FUNCTIONAL_FLOOR"
+    ]
+  },
+  {
+    "source": "original/amos/analysis/e1_meff_configs.py",
+    "destination": "code/stats/amos/analysis/effective_size.py",
+    "source_sha256": "f3fd6ca329fe5b153d2ffa092805e478f143f8a076ade7e08d0e4e6b217ca9f8",
+    "destination_sha256": "9a9ab8250533d205a3f6e794d3c57fb4dc48138fdb6691e8a6dc5d0d7384ed2c",
+    "statistical_output_scope": "estimates, intervals, threshold selection and support",
+    "retained_definitions": [
+      "FIXED_THRESHOLDS",
+      "MIN_FAILURES",
+      "MIN_PASSES",
+      "UNDEFINED_REASON",
+      "TraceCollection",
+      "PoolSpec",
+      "threshold_union",
+      "member_support",
+      "_pool_spec_fixed",
+      "_pool_spec_diverse4",
+      "_correlation_matrix",
+      "pool_summary",
+      "_resample_indices",
+      "bootstrap_pool_rows",
+      "_threshold_record",
+      "analyze_pool"
+    ]
+  },
+  {
+    "source": "original/amos/analysis/e4_nonpearson_configs.py",
+    "destination": "code/stats/amos/analysis/failure_comparison.py",
+    "source_sha256": "e2b60ad9dade9b8c093798cc62862e479e019f6adbedbfe47c53464757375086",
+    "destination_sha256": "4fd592f27697a7cebd550e59352e368b3d1d83a62879ee13102a83cfa92585a6",
+    "retained_definitions": [
+      "METRICS",
+      "UNDEFINED_REASON",
+      "_pair_arrays",
+      "amos_pair_masks",
+      "_support",
+      "_floor_gate",
+      "_stratum",
+      "metric_points",
+      "_ci",
+      "bootstrap_metrics"
+    ]
+  },
+  {
+    "source": "original/amos/analysis/l1a_metrics.py",
+    "destination": "code/stats/amos/analysis/failure_metrics.py",
+    "source_sha256": "5308a20ec266c08cddf3837f1d6cc2929e7d65bb14e430678b689235cab382d1",
+    "destination_sha256": "9f67536b22aa0f8eb3e362b646537b9874e3ee6a99ec333a5a70b15bf4132607",
+    "retained_definitions": [
+      "DIRECTIONS",
+      "_metric_matrices"
+    ]
+  },
+  {
+    "source": "original/amos/evaluate_masks.py",
+    "destination": "code/stats/amos/evaluate_masks.py",
+    "source_sha256": "42b2bdf145b430515c13d402031d941fcc92313c067c6c8262a30a3aade15173",
+    "destination_sha256": "00c010515efa5471b9a2ed3e9af0fbd1dfd9dc89e9d51dac961b0d3a2b92c1bc"
+  },
+  {
+    "source": "original/amos/finalize_organs.py",
+    "destination": "code/stats/amos/finalize_organs.py",
+    "source_sha256": "ca5fe0aa5dc1c0b6e91bd0bcef091f2008f7c2375d6cf819c5773f2570168368",
+    "destination_sha256": "3c10b45a5776d2cd6653c6fcc00ad5595e3cdf28ba467ea17a053677bf6b78d6"
+  },
+  {
+    "source": "original/amos/test_evaluator_inputs.py",
+    "destination": "code/stats/amos/test_evaluator_inputs.py",
+    "source_sha256": "b8d567c48645cbdd03a6dadaf44e639bea36f021ad56f249acf197fcf7ac6a38",
+    "destination_sha256": "01778e9f4c1bc29439334e4ca2b66954fa833558cfb4c979a9447c8ad3014c44"
+  },
+  {
+    "source": "original/amos/test_finalize_organs.py",
+    "destination": "code/stats/amos/test_finalize_organs.py",
+    "source_sha256": "dbd0476d757360f5d7c604d710a227c1996b86da5265110ccc6aa4ebbe126f9f",
+    "destination_sha256": "dbd0476d757360f5d7c604d710a227c1996b86da5265110ccc6aa4ebbe126f9f"
+  },
+  {
+    "source": "original/replay_amos.py",
+    "destination": "code/stats/recompute_amos.py",
+    "source_sha256": "628291be31cc19df92e7bcbab6ceb57003624d03ddbeed08dab7f69159fe0638",
+    "destination_sha256": "5542f9ccb3a0c0d0bfe3ec7e75c2ccc5add367c259b18cb1364f1c984a99e799"
+  },
+  {
+    "source": "original/analysis/__init__.py",
+    "destination": "code/stats/controls/analysis/__init__.py",
+    "source_sha256": "8703ac03c30fb9c741fe2ea939b301573b6bebacdb6f1aeadade0fe6dee3c2cb",
+    "destination_sha256": "0e1577ae06be1937954cc3326f928bf13a2dd23d972b1f22f54e07ef14370358"
+  },
+  {
+    "source": "original/analysis/e1_meff_configs.py",
+    "destination": "code/stats/controls/analysis/effective_size.py",
+    "source_sha256": "99181bf72d574864d69c9e19fd931ae12d3542029bb307d2d7796fbcbd684817",
+    "destination_sha256": "676f5f1b7809db8227da53bc2b2a1f587a199d8722b92c9889ab2c120f76e2b3",
+    "retained_definitions": [
+      "FIXED_THRESHOLDS",
+      "MIN_FAILURES",
+      "MIN_PASSES",
+      "UNDEFINED_REASON",
+      "TraceCollection",
+      "PoolSpec",
+      "_read_json",
+      "_trace_values",
+      "_load_trace_paths",
+      "threshold_union",
+      "member_support",
+      "_pool_spec_diverse4",
+      "_correlation_matrix",
+      "pool_summary",
+      "_resample_indices",
+      "bootstrap_pool_rows",
+      "_threshold_record"
+    ]
+  },
+  {
+    "source": "original/analysis/e4_nonpearson_configs.py",
+    "destination": "code/stats/controls/analysis/failure_comparison.py",
+    "source_sha256": "f113e35f393953c1c585ee6ee37c64b7ae7db9044998f6fab7a2dcc1fa70f425",
+    "destination_sha256": "bdfd638995e763631a89128313fe8da8d977a764ef1317a271ec53426e355fc7",
+    "retained_definitions": [
+      "METRICS",
+      "DEPENDENCE_DIRECTION",
+      "UNDEFINED_REASON",
+      "_pair_arrays",
+      "nnunet_pair_masks",
+      "_pearson_point",
+      "_support",
+      "_floor_gate",
+      "_stratum",
+      "metric_points",
+      "_ci",
+      "bootstrap_metrics",
+      "classify_order"
+    ]
+  },
+  {
+    "source": "original/analysis/l1a_metrics.py",
+    "destination": "code/stats/controls/analysis/failure_metrics.py",
+    "source_sha256": "bf6c3dc83006d98d7094fb9810df150472a3f272ab769af3827dabfb548fdda3",
+    "destination_sha256": "3b269fa621c950f21897f2b28a48ba9154af26ca8892836ecccf705d5eadce55",
+    "retained_definitions": [
+      "DIRECTIONS",
+      "KAPPA_NEVER_FAIL",
+      "_check_kappa_never_fail",
+      "_binary_inputs",
+      "_counts",
+      "cohen_kappa",
+      "q_statistic",
+      "disagreement_rate",
+      "double_fault_rate",
+      "_same_mask",
+      "_metric_matrices"
+    ]
+  },
+  {
+    "source": "original/analysis/l2unet_decoder_matched.py",
+    "destination": "code/stats/controls/analysis/decoder_pairs.py",
+    "source_sha256": "1962d64291a5260a5cc960204a8276ace7008b50f19e4843c3083635deb1df6e",
+    "destination_sha256": "4e50bb6af25093d5f1c20ad0c61048744ae0101f16500bda4392497872f62f71",
+    "retained_definitions": [
+      "_pair_masks"
+    ]
+  },
+  {
+    "source": "original/analysis/gate0.py",
+    "destination": "code/stats/controls/analysis/trace_validation.py",
+    "source_sha256": "9a333ab45ac72704831d978cb05a49190901cc25cf53694a5c108d19d7797a6e",
+    "destination_sha256": "b9cde87c2fc06d216e41cbdbdabb1b272b5a4c0e65d78202dbd4e6e19919d0d9",
+    "retained_definitions": [
+      "DINOV2_PAIR",
+      "Trace",
+      "_validate_trace",
+      "load_trace",
+      "apply_bundle_floor"
+    ]
+  },
+  {
+    "source": "original/analysis/common.py",
+    "destination": "code/stats/controls/analysis/common.py",
+    "source_sha256": "c80cb65ab0b90f94817f5a16f7053d11431355c0e3ee13716ce13031bdd20f62",
+    "destination_sha256": "1df3f257552e99f6f7daf9cdf05eca186f002b210fd78f1b6e74bdba12af4aa9",
+    "retained_definitions": [
+      "FUNCTIONAL_FLOOR",
+      "subject_ids"
+    ]
+  },
+  {
+    "source": "original/controls/compute_controls.py",
+    "destination": "code/stats/controls/compute_controls.py",
+    "source_sha256": "dd7cf5e1d78fa48bb36faa9daed532d1a4a61cc53f5020705488866eecf68282",
+    "destination_sha256": "65a6c12f21ab408ffa0def05c0a0f4d332a453461c699a89eb5d12a095dd7906"
+  },
+  {
+    "source": "original/recompute_controls.py",
+    "destination": "code/stats/recompute_controls.py",
+    "source_sha256": "2787f533202a051137ee280ef1ed33c8657c23b573ee37c75bd4d53b537b746f",
+    "destination_sha256": "2db88f7f59b97c768a40f98fe1f124763a8e59a773cea28f32ff4a94fd769d73"
+  }
+]

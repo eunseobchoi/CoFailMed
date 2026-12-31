@@ -1,0 +1,8 @@
+# Use LF for source code and manifests. Preserve each CSV exactly as published.
+* text=auto eol=lf
+reference_results/*.csv -text
+pair_results/*.csv -text
+*.npz binary
+*.gz binary
+*.pdf binary
+*.png binary
